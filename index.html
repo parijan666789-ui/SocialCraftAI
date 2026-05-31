@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SocialCraft AI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>SocialCraft AI</h2>
+
+    <ul>
+        <li>Dashboard</li>
+        <li>Content Generator</li>
+        <li>Hashtag Generator</li>
+        <li>LinkedIn Posts</li>
+        <li>Instagram Captions</li>
+        <li>Image Prompts</li>
+        <li>Settings</li>
+    </ul>
+</div>
+
+<div class="main">
+
+    <div class="topbar">
+        <h1>AI Content Generator</h1>
+        <div class="credits">Credits: 100</div>
+    </div>
+
+    <div class="generator">
+
+        <input
+        type="text"
+        id="business"
+        placeholder="Enter Business Type">
+
+        <select id="platform">
+            <option>Instagram</option>
+            <option>Facebook</option>
+            <option>LinkedIn</option>
+            <option>Twitter/X</option>
+        </select>
+
+        <button onclick="generateContent()">
+            Generate AI Content
+        </button>
+
+        <textarea id="result"></textarea>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
